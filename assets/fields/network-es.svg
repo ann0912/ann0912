@@ -1,18 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="348" height="156" viewBox="0 0 348 156" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="79" viewBox="0 0 320 79" role="img" aria-labelledby="title desc">
   <title id="title">Redes e infraestructura de TI</title>
-  <desc id="desc">Redes · Conectividad. Linux · Virtualización.</desc>
-  <rect width="348" height="152" rx="17" fill="#795343"/>
-  <rect x="6" y="6" width="336" height="140" rx="12" fill="none" stroke="#BBD9EE" stroke-opacity=".72"/>
-  <path d="M24 82H324" stroke="#FFFCF7" stroke-dasharray="2 4" opacity=".58"/>
-  <g transform="translate(48 44) rotate(-9) scale(0.92)" stroke="#201D20" fill="none">
-    <circle r="31" fill="#FFFCF7" stroke-width="1.4"/>
-    <circle r="27" stroke-dasharray="1 3" stroke-linecap="round"/>
-    <path transform="translate(-19 -19) scale(.79)" d="M7 6H41V18H7ZM12 12h1m5 0h1M29 12h7M24 18V29M10 34V29H38V34M4 34H16V42H4ZM32 34H44V42H32Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/>
+  <desc id="desc">Conectividad · Linux · Virtualización</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #201D20; stroke: #BBD9EE; stroke-opacity: .52 }
+      text { fill: #FFFCF7 }
+      text[fill="#795343"] { fill: #BBD9EE }
+      text[fill="#78283E"] { fill: #EBC3D0 }
+      svg > path { stroke: #EBC3D0 }
+      circle { stroke: #FFFCF7; stroke-opacity: .62 }
+    }
+  </style>
+  <rect x=".5" y=".5" width="319" height="74" rx="8" fill="#FFFCF7" stroke="#795343" stroke-opacity=".22"/>
+  <g transform="translate(28 37)">
+    <circle r="17" fill="#795343" stroke="#FFFCF7" stroke-opacity=".22"/>
+    <path transform="translate(-11.04 -11.04) scale(.46)" d="M7 6H41V18H7ZM12 12h1m5 0h1M29 12h7M24 18V29M10 34V29H38V34M4 34H16V42H4ZM32 34H44V42H32Z" fill="none" stroke="#FFFCF7" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <path transform="translate(312 24) scale(0.48)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#FFFCF7"/>
-  <path transform="translate(324 34) scale(0.28)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#FFFCF7"/>
-  <text x="91" y="36" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="22" fill="#FFFCF7" text-anchor="start" font-weight="bold">Redes e</text>
-  <text x="91" y="63" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="22" fill="#FFFCF7" text-anchor="start" font-weight="bold" textLength="200.0" lengthAdjust="spacingAndGlyphs">infraestructura de TI</text>
-  <text x="174" y="107" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="middle">Redes · Conectividad</text>
-  <text x="174" y="130" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="middle">Linux · Virtualización</text>
+  <text x="55" y="34" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="17" fill="#201D20" text-anchor="start" font-weight="bold">Redes e infraestructura de TI</text>
+  <text x="55" y="55" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#795343" text-anchor="start" textLength="222.2" lengthAdjust="spacingAndGlyphs">Conectividad · Linux · Virtualización</text>
 </svg>

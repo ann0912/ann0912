@@ -1,22 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="348" height="250" viewBox="0 0 348 250" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="138" viewBox="0 0 320 138" role="img" aria-labelledby="title desc">
   <title id="title">Lima Norte Saludable</title>
-  <desc id="desc">WEB Y SEGURIDAD. Registro de mascotas y reportes de salubridad con seguimiento municipal y control de acceso por roles. Leaflet · Supabase · PostgreSQL.</desc>
-  <rect width="348" height="245" rx="17" fill="#201D20"/>
-  <rect x="6" y="6" width="336" height="233" rx="12" fill="none" stroke="#EBC3D0" stroke-width="1.3"/>
-  <path d="M23 84H325" stroke="#EBC3D0" stroke-dasharray="2 4" stroke-linecap="round"/>
-  <g transform="translate(297 45) rotate(-9) scale(0.9)" stroke="#201D20" fill="none">
-    <circle r="31" fill="#FFFCF7" stroke-width="1.4"/>
-    <circle r="27" stroke-dasharray="1 3" stroke-linecap="round"/>
-    <path transform="translate(-19 -19) scale(.79)" d="M24 43Q9 27 9 18a15 15 0 1 1 30 0Q39 27 24 43ZM24 17Q14 23 20 25Q24 23 28 25Q34 23 24 17ZM18 15v1M22 11v1M27 11v1M31 15v1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/>
+  <desc id="desc">Web y seguridad. Registro de mascotas y reportes sanitarios con seguimiento municipal y acceso por rol. Leaflet · Supabase · PostgreSQL.</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #201D20; stroke: #BBD9EE; stroke-opacity: .52 }
+      text { fill: #FFFCF7 }
+      text[fill="#795343"] { fill: #BBD9EE }
+      text[fill="#78283E"] { fill: #EBC3D0 }
+      svg > path { stroke: #EBC3D0 }
+      circle { stroke: #FFFCF7; stroke-opacity: .62 }
+    }
+  </style>
+  <rect x=".6" y=".6" width="318.8" height="132" rx="10" fill="#FFFCF7" stroke="#795343" stroke-opacity=".36"/>
+  <g transform="translate(29 29)">
+    <circle r="17" fill="#201D20" stroke="#FFFCF7" stroke-opacity=".22"/>
+    <path transform="translate(-11.04 -11.04) scale(.46)" d="M24 43Q9 27 9 18a15 15 0 1 1 30 0Q39 27 24 43ZM24 17Q14 23 20 25Q24 23 28 25Q34 23 24 17ZM18 15v1M22 11v1M27 11v1M31 15v1" fill="none" stroke="#FFFCF7" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <path transform="translate(255 25) scale(0.45)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#FFFCF7"/>
-  <text x="23" y="32" font-family="Arial, 'Liberation Sans', sans-serif" font-size="12" fill="#FFFCF7" text-anchor="start" font-weight="bold" letter-spacing="1.25">WEB Y SEGURIDAD</text>
-  <text x="22" y="64" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="22" fill="#FFFCF7" text-anchor="start" font-weight="bold" textLength="207.8" lengthAdjust="spacingAndGlyphs">Lima Norte Saludable</text>
-  <text x="23" y="111" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="start">Registro de mascotas y reportes de</text>
-  <text x="23" y="132" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="start">salubridad con seguimiento municipal</text>
-  <text x="23" y="153" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="start">y control de acceso por roles.</text>
-  <text x="23" y="181" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#FFFCF7" text-anchor="start" font-weight="bold">Leaflet · Supabase · PostgreSQL</text>
-  <rect x="22" y="196" width="304" height="32" rx="10" fill="#FFFCF7"/>
-  <path d="M296 218l12-12m-10 0h10v10" stroke="#78283E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="36" y="217" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#78283E" text-anchor="start" font-weight="bold">Ver repositorio</text>
+  <path d="M16 58H304" stroke="#201D20" stroke-width="1.2" opacity="0.4"/>
+  <path d="M288 33l12-12m-10 0h10v10" stroke="#201D20" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="56" y="22" font-family="Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#795343" text-anchor="start">Web y seguridad</text>
+  <text x="55" y="45" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="21" fill="#201D20" text-anchor="start" font-weight="bold" textLength="198.3" lengthAdjust="spacingAndGlyphs">Lima Norte Saludable</text>
+  <text x="16" y="79" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#201D20" text-anchor="start" textLength="265.2" lengthAdjust="spacingAndGlyphs">Registro de mascotas y reportes sanitarios</text>
+  <text x="16" y="98" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#201D20" text-anchor="start" textLength="271.5" lengthAdjust="spacingAndGlyphs">con seguimiento municipal y acceso por rol.</text>
+  <text x="16" y="120" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#201D20" text-anchor="start" font-weight="bold">Leaflet · Supabase · PostgreSQL</text>
 </svg>

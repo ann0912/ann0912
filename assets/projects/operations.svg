@@ -1,27 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="348" height="258" viewBox="0 0 348 258" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="153" viewBox="0 0 320 153" role="img" aria-labelledby="title desc">
   <title id="title">Logistics Operations Analytics</title>
-  <desc id="desc">PLANNED. Analyze customs, international freight, local transport, warehousing and inventory. Visualize logistics costs and operating indicators. Python · SQL · Excel · Power BI.</desc>
-  <rect width="348" height="253" rx="17" fill="#78283E"/>
-  <rect x="6" y="6" width="336" height="241" rx="12" fill="none" stroke="#EBC3D0" stroke-width="1.3"/>
-  <path d="M23 84H325" stroke="#EBC3D0" stroke-dasharray="2 4" stroke-linecap="round"/>
-  <path d="M6 18Q6 6 18 6H330Q342 6 342 18V84H6Z" fill="#201D20" opacity="0.26"/>
-  <path d="M6 84H342" stroke="#EBC3D0"/>
-  <g transform="translate(305 45) rotate(-9) scale(0.77)" stroke="#78283E" fill="none">
-    <circle r="31" fill="#FFFCF7" stroke-width="1.4"/>
-    <circle r="27" stroke-dasharray="1 3" stroke-linecap="round"/>
-    <path transform="translate(-19 -19) scale(.79)" d="M5 16L24 6L43 16L24 26ZM5 16V33L24 43L43 33V16M24 26V43M15 11L34 21V29M10 27L15 30" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/>
+  <desc id="desc">Planned. Analyze customs, international freight, local transport, storage and inventory. Visualize costs and operating indicators. Python · SQL · Excel · Power BI.</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #201D20; stroke: #BBD9EE; stroke-opacity: .52 }
+      text { fill: #FFFCF7 }
+      text[fill="#795343"] { fill: #BBD9EE }
+      text[fill="#78283E"] { fill: #EBC3D0 }
+      svg > path { stroke: #EBC3D0 }
+      circle { stroke: #FFFCF7; stroke-opacity: .62 }
+    }
+  </style>
+  <rect x=".6" y=".6" width="318.8" height="147" rx="10" fill="#FFFCF7" stroke="#78283E" stroke-dasharray="4 4" stroke-opacity=".75"/>
+  <g transform="translate(29 29)">
+    <circle r="17" fill="#78283E" stroke="#FFFCF7" stroke-opacity=".22"/>
+    <path transform="translate(-11.04 -11.04) scale(.46)" d="M5 16L24 6L43 16L24 26ZM5 16V33L24 43L43 33V16M24 26V43M15 11L34 21V29M10 27L15 30" fill="none" stroke="#FFFCF7" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
-  <path transform="translate(260 25) scale(0.45)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#FFFCF7"/>
-  <text x="23" y="32" font-family="Arial, 'Liberation Sans', sans-serif" font-size="12" fill="#FFFCF7" text-anchor="start" font-weight="bold" letter-spacing="1.25">PLANNED</text>
-  <text x="22" y="64" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="18" fill="#FFFCF7" text-anchor="start" font-weight="bold" textLength="234.0" lengthAdjust="spacingAndGlyphs">Logistics Operations Analytics</text>
-  <text x="23" y="111" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="start">Analyze customs, international freight,</text>
-  <text x="23" y="132" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="start">local transport, warehousing and</text>
-  <text x="23" y="153" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="start">inventory. Visualize logistics costs</text>
-  <text x="23" y="174" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="start">and operating indicators.</text>
-  <text x="23" y="207" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="14" fill="#EBC3D0" text-anchor="start" font-style="italic">Planned tools</text>
-  <text x="23" y="229" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="start" font-weight="bold">Python · SQL · Excel · Power BI</text>
-  <g transform="translate(303 215) rotate(12) scale(0.68)" stroke="#201D20" stroke-width="1.4">
-    <path d="M0-7C-12-24 12-24 7-8C23-14 25 7 8 4C21 18 1 25 0 9C-5 26-23 12-9 4C-27 4-17-17-5-8Q-2-6 0-7Z" fill="#EBC3D0"/>
-    <circle r="3.6" fill="#201D20"/>
-  </g>
+  <text x="55" y="22" font-family="Arial, 'Liberation Sans', sans-serif" font-size="12" fill="#78283E" text-anchor="start" font-weight="bold" letter-spacing="1.4">PLANNED</text>
+  <text x="55" y="45" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="18" fill="#78283E" text-anchor="start" font-weight="bold" textLength="234.0" lengthAdjust="spacingAndGlyphs">Logistics Operations Analytics</text>
+  <text x="16" y="72" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#201D20" text-anchor="start">Analyze customs, international freight,</text>
+  <text x="16" y="91" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#201D20" text-anchor="start">local transport, storage and inventory.</text>
+  <text x="16" y="110" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#201D20" text-anchor="start" textLength="249.5" lengthAdjust="spacingAndGlyphs">Visualize costs and operating indicators.</text>
+  <text x="16" y="133" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#78283E" text-anchor="start" font-weight="bold">Python · SQL · Excel · Power BI</text>
 </svg>
