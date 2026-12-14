@@ -1,26 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="138" viewBox="0 0 320 138" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="88" role="img" aria-labelledby="title desc">
   <title id="title">DentaIA Kids ML</title>
   <desc id="desc">Computer vision. Academic models for tooth and lesion segmentation in dental images. PyTorch · Torchvision · RF-DETR.</desc>
   <style>
+    .paper { fill: #FFFCF7; stroke: #795343; stroke-opacity: .43 }
+    text { font: 14px Arial, 'Liberation Sans', sans-serif; fill: #201D20 }
+    .name { font: bold 18px 'Times New Roman', 'Liberation Serif', serif; fill: #78283E }
+    .tools { font-size: 13px; fill: #795343 }
+    .status { font-size: 12px; font-weight: bold; fill: #78283E }
+    .arrow { stroke: #78283E }
+    .medium, .narrow, .mini { display: none }
+    @media (max-width: 369px) {
+      .full { display: none }
+      .medium { display: inline }
+      .name { font-size: 15px }
+      text, .tools { font-size: 13px }
+    }
+    @media (max-width: 239px) {
+      .medium { display: none }
+      .narrow { display: inline }
+      .name { font-size: 14px }
+      text, .tools, .status { font-size: 12px }
+    }
+    @media (max-width: 159px) {
+      .narrow { display: none }
+      .mini { display: inline }
+      .name { font-size: 12px }
+      text, .tools, .status { font-size: 11px }
+    }
+    @media (max-width: 129px) {
+      .name { transform: scaleX(.88) }
+    }
     @media (prefers-color-scheme: dark) {
-      rect { fill: #201D20; stroke: #BBD9EE; stroke-opacity: .52 }
+      .paper { fill: #201D20; stroke: #BBD9EE; stroke-opacity: .65 }
       text { fill: #FFFCF7 }
-      text[fill="#795343"] { fill: #BBD9EE }
-      text[fill="#78283E"] { fill: #EBC3D0 }
-      svg > path { stroke: #EBC3D0 }
-      circle { stroke: #FFFCF7; stroke-opacity: .62 }
+      .name { fill: #EBC3D0 }
+      .tools { fill: #BBD9EE }
+      .status { fill: #EBC3D0 }
+      .arrow { stroke: #EBC3D0 }
     }
   </style>
-  <rect x=".6" y=".6" width="318.8" height="132" rx="10" fill="#FFFCF7" stroke="#795343" stroke-opacity=".36"/>
-  <g transform="translate(29 29)">
-    <circle r="17" fill="#EBC3D0" stroke="#78283E" stroke-opacity=".22"/>
-    <path transform="translate(-11.04 -11.04) scale(.46)" d="M24 9C9-2 3 13 10 25C13 30 13 43 18 43C22 43 19 30 24 30S26 43 30 43C35 43 35 30 38 25Q42 19 39 15M17 8Q25 13 29 8M37 1Q37 8 44 8Q37 8 37 15Q37 8 30 8Q37 8 37 1" fill="none" stroke="#78283E" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect class="paper" width="100%" height="88" rx="7" stroke-width="2"/>
+  <defs>
+    <symbol id="icon" viewBox="-10 -10 68 68">
+      <circle cx="24" cy="24" r="32" fill="#EBC3D0" stroke="#78283E" stroke-width="2" stroke-opacity=".45"/>
+      <path d="M24 9C9-2 3 13 10 25C13 30 13 43 18 43C22 43 19 30 24 30S26 43 30 43C35 43 35 30 38 25Q42 19 39 15M17 8Q25 13 29 8M37 1Q37 8 44 8Q37 8 37 15Q37 8 30 8Q37 8 37 1" stroke="#78283E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </symbol>
+  </defs>
+  <g class="full">
+    <use href="#icon" x="11" y="6" width="23" height="23"/>
+    <text x="41" y="24" class="name">DentaIA Kids ML</text>
+    <svg x="100%" width="1" height="24" overflow="visible"><path class="arrow" transform="translate(-19 0)" d="M0 18l8-8m-7 0h7v7" fill="none" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <text x="12" y="49">Segmenting teeth and lesions in dental images</text>
+    <text x="12" y="73" class="tools">PyTorch · Torchvision · RF-DETR</text>
   </g>
-  <path d="M16 58H304" stroke="#EBC3D0" stroke-width="1.2" opacity="1"/>
-  <path d="M288 33l12-12m-10 0h10v10" stroke="#78283E" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="56" y="22" font-family="Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#795343" text-anchor="start">Computer vision</text>
-  <text x="55" y="45" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="21" fill="#78283E" text-anchor="start" font-weight="bold">DentaIA Kids ML</text>
-  <text x="16" y="79" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#201D20" text-anchor="start">Academic models for tooth and lesion</text>
-  <text x="16" y="98" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#201D20" text-anchor="start">segmentation in dental images.</text>
-  <text x="16" y="120" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#78283E" text-anchor="start" font-weight="bold">PyTorch · Torchvision · RF-DETR</text>
+  <g class="medium">
+    <use href="#icon" x="9" y="6" width="21" height="21"/>
+    <text x="35" y="24" class="name">DentaIA Kids ML</text>
+    <svg x="100%" width="1" height="24" overflow="visible"><path class="arrow" transform="translate(-19 0)" d="M0 18l8-8m-7 0h7v7" fill="none" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <text x="10" y="49">Tooth and lesion segmentation</text>
+    <text x="10" y="73" class="tools">PyTorch · RF-DETR</text>
+  </g>
+  <g class="narrow">
+    <use href="#icon" x="7" y="4" width="17" height="17"/>
+    <text x="8" y="39" class="name">DentaIA Kids ML</text>
+    <svg x="100%" width="1" height="24" overflow="visible"><path class="arrow" transform="translate(-19 0)" d="M0 18l8-8m-7 0h7v7" fill="none" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <text x="8" y="58">Dental imaging</text>
+    <text x="8" y="77" class="tools">PyTorch · RF-DETR</text>
+  </g>
+  <g class="mini">
+    <use href="#icon" x="5" y="4" width="15" height="15"/>
+    <text x="6" y="39" class="name">DentaIA Kids ML</text>
+    <svg x="100%" width="1" height="24" overflow="visible"><path class="arrow" transform="translate(-19 0)" d="M0 18l8-8m-7 0h7v7" fill="none" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <text x="6" y="58">Dental imaging</text>
+    <text x="6" y="76" class="tools">PyTorch</text>
+  </g>
 </svg>

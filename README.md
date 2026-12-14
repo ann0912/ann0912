@@ -9,13 +9,13 @@ I’m a native Spanish speaker and use English professionally. My experience as 
 ### ✿ Fields of interest
 
 <p align="center">
-  <img src="assets/fields/logistics.svg" alt="Logistics &amp; Supply Chain Analytics. International trade · Customs · International freight. Local transport · Warehousing · Inventory · Operations analytics.">
-  <img src="assets/fields/data.svg" alt="Data Analytics, Business Intelligence &amp; Big Data. Visualization · Business reporting.">
-  <img src="assets/fields/network.svg" alt="Networks &amp; IT Infrastructure. Connectivity · Linux · Virtualization.">
-  <img src="assets/fields/security.svg" alt="Cybersecurity. Network defense · Secure systems.">
-  <img src="assets/fields/ai.svg" alt="Artificial Intelligence &amp; Machine Learning. Deep learning · Computer vision · RAG.">
-  <img src="assets/fields/software.svg" alt="Software Engineering &amp; Process Automation. Architecture · Testing · Documentation.">
-  <img src="assets/fields/cloud.svg" alt="Cloud &amp; DevOps. Cloud infrastructure · Deployment · CI/CD.">
+  <img src="assets/fields/logistics.svg" width="49%" height="40" alt="Logistics &amp; Supply Chain Analytics">
+  <img src="assets/fields/data.svg" width="49%" height="40" alt="Data Analytics, Business Intelligence &amp; Big Data">
+  <img src="assets/fields/network.svg" width="49%" height="40" alt="Networks &amp; IT Infrastructure">
+  <img src="assets/fields/security.svg" width="49%" height="40" alt="Cybersecurity">
+  <img src="assets/fields/ai.svg" width="49%" height="40" alt="Artificial Intelligence &amp; Machine Learning">
+  <img src="assets/fields/software.svg" width="49%" height="40" alt="Software Engineering &amp; Process Automation">
+  <img src="assets/fields/cloud.svg" width="49%" height="40" alt="Cloud &amp; DevOps">
 </p>
 
 ### Technical toolbox
@@ -55,32 +55,35 @@ I use these tools and methods across coursework and projects. My experience vari
 **Currently learning & strengthening** · I’m also building on my experience in supply chain analytics.<br>
 <img src="assets/toolbox/data-engineering.svg" height="28" alt="Databricks, PySpark"> <img src="assets/toolbox/erp.svg" height="28" alt="ERP, SAP fundamentals"> <img src="assets/toolbox/defense.svg" height="28" alt="Defensive Cybersecurity"> <img src="assets/toolbox/network-security.svg" height="28" alt="Network Security">
 
-<p align="center"><img src="assets/divider.svg" width="644" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="100%" height="20" alt=""></p>
 
 ### ♡ Selected projects
 
 <p align="center">
-  <a href="https://github.com/ann0912/DentaIA-Kids-ML"><img src="assets/projects/dentaia.svg" alt="DentaIA Kids ML. Computer vision. Academic models for tooth and lesion segmentation in dental images. PyTorch · Torchvision · RF-DETR. View repository."></a>
-  <a href="https://github.com/ann0912/pfc3-examen"><img src="assets/projects/lima.svg" alt="Lima Norte Saludable. Web &amp; application security. Pet registration and sanitation reports with municipal follow-up and role checks. Leaflet · Supabase · PostgreSQL. View repository."></a>
-  <a href="https://github.com/ann0912/forestwatch-ai"><img src="assets/projects/forestwatch.svg" alt="ForestWatch AI. Environmental analytics. Charts and exploratory projections of tree cover loss in Peru. pandas · Plotly · Streamlit. View repository."></a>
-  <a href="https://github.com/ann0912/smartgrid-ai-rag"><img src="assets/projects/smartgrid.svg" alt="SmartGrid AI RAG. Generative AI. A chatbot that retrieves document excerpts to answer questions about smart grids. Gemini · MongoDB Atlas · Streamlit. View repository."></a>
+  <a href="https://github.com/ann0912/DentaIA-Kids-ML"><img src="assets/projects/dentaia.svg" width="49%" height="88" alt="DentaIA Kids ML. Computer vision. Academic models for tooth and lesion segmentation in dental images. PyTorch · Torchvision · RF-DETR. View repository."></a>
+  <a href="https://github.com/ann0912/pfc3-examen"><img src="assets/projects/lima.svg" width="49%" height="88" alt="Lima Norte Saludable. Web &amp; application security. Pet registration and sanitation reports with municipal follow-up and role checks. Leaflet · Supabase · PostgreSQL. View repository."></a>
+  <a href="https://github.com/ann0912/forestwatch-ai"><img src="assets/projects/forestwatch.svg" width="49%" height="88" alt="ForestWatch AI. Environmental analytics. Charts and exploratory projections of tree cover loss in Peru. pandas · Plotly · Streamlit. View repository."></a>
+  <a href="https://github.com/ann0912/smartgrid-ai-rag"><img src="assets/projects/smartgrid.svg" width="49%" height="88" alt="SmartGrid AI RAG. Generative AI. A chatbot that retrieves document excerpts to answer questions about smart grids. Gemini · MongoDB Atlas · Streamlit. View repository."></a>
 </p>
 
-- **[DentaIA Kids ML](https://github.com/ann0912/DentaIA-Kids-ML)** · DentaIA’s academic ML component uses Mask R-CNN (ResNet-50-FPN) for individual teeth, U-Net (ResNet-34) for lesions and MobileNetV3-Small for image quality. Detection loads separate RF-DETR Small weights. These experiments do not establish clinical validity.
-- **[Lima Norte Saludable](https://github.com/ann0912/pfc3-examen)** · The JavaScript app maps approximate report locations. Supabase Auth, PostgreSQL row-level security and private storage control access. GitHub Actions runs Node.js tests, CodeQL and Gitleaks before deployment to Vercel.
-- **[ForestWatch AI](https://github.com/ann0912/forestwatch-ai)** · The app compares Ridge projections with a baseline that repeats the previous year’s loss. Tree cover loss can be temporary.
-- **[SmartGrid AI RAG](https://github.com/ann0912/smartgrid-ai-rag)** · Gemini embeds each question and drafts an answer using passages retrieved by MongoDB Atlas vector search.
+<details>
+<summary>Technical notes on the four projects</summary>
+
+- **[DentaIA Kids ML](https://github.com/ann0912/DentaIA-Kids-ML)** · This academic project uses PyTorch and Torchvision. It applies Mask R-CNN (ResNet-50-FPN) for individual teeth, U-Net (ResNet-34) for lesions and MobileNetV3-Small for image quality. Detection uses separate RF-DETR Small weights. These experiments do not establish clinical validity.
+- **[Lima Norte Saludable](https://github.com/ann0912/pfc3-examen)** · The JavaScript app uses Leaflet to map approximate report locations for municipal follow-up. Supabase Auth, PostgreSQL row-level security and private storage restrict access by role. GitHub Actions runs Node.js tests, CodeQL and Gitleaks before deployment to Vercel.
+- **[ForestWatch AI](https://github.com/ann0912/forestwatch-ai)** · The Streamlit app uses pandas and Plotly to chart tree cover loss in Peru. It compares exploratory Ridge projections with a baseline that repeats the previous year’s loss. Tree cover loss can be temporary.
+- **[SmartGrid AI RAG](https://github.com/ann0912/smartgrid-ai-rag)** · In the Streamlit chatbot, Gemini embeds each question and drafts an answer using passages retrieved by MongoDB Atlas vector search.
+
+</details>
 
 ### ✧ Upcoming projects
 
-Both projects are in the planning stage.
-
 <p align="center">
-  <img src="assets/projects/operations.svg" alt="Logistics Operations Analytics. Planned. Analyze customs, international freight, local transport, storage and inventory. Visualize costs and operating indicators. Planned tools · Python · SQL · Excel · Power BI.">
-  <img src="assets/projects/labs.svg" alt="Network &amp; Cybersecurity Labs. Planned. Build and document labs on networking, virtualization, network security and defensive cybersecurity. Planned tools · Cisco IOS · GNS3 · Linux.">
+  <img src="assets/projects/operations.svg" width="49%" height="88" alt="Logistics Operations Analytics. Planned. Analyze customs, international freight, local transport, storage and inventory. Visualize costs and operating indicators. Planned tools · Python · SQL · Excel · Power BI.">
+  <img src="assets/projects/labs.svg" width="49%" height="88" alt="Network &amp; Cybersecurity Labs. Planned. Build and document labs on networking, virtualization, network security and defensive cybersecurity. Planned tools · Cisco IOS · GNS3 · Linux.">
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="644" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="100%" height="20" alt=""></p>
 
 ### ✿ International education & experience
 
@@ -119,13 +122,13 @@ Mi experiencia como **intérprete bilingüe**, con español nativo e inglés pro
 ### ✿ Áreas de interés
 
 <p align="center">
-  <img src="assets/fields/logistics-es.svg" alt="Logística y analítica de la cadena de suministro. Comercio internacional · Aduanas · Flete internacional. Transporte local · Almacenaje · Inventarios · Análisis operativo.">
-  <img src="assets/fields/data-es.svg" alt="Analítica de datos, inteligencia de negocios y Big Data. Visualización · Informes de gestión.">
-  <img src="assets/fields/network-es.svg" alt="Redes e infraestructura de TI. Conectividad · Linux · Virtualización.">
-  <img src="assets/fields/security-es.svg" alt="Ciberseguridad. Defensa de redes · Sistemas seguros.">
-  <img src="assets/fields/ai-es.svg" alt="Inteligencia artificial y aprendizaje automático. Aprendizaje profundo · Visión · RAG.">
-  <img src="assets/fields/software-es.svg" alt="Ingeniería de software y automatización de procesos. Arquitectura · Pruebas · Documentación.">
-  <img src="assets/fields/cloud-es.svg" alt="Nube y DevOps. Infraestructura · Despliegue · CI/CD.">
+  <img src="assets/fields/logistics-es.svg" width="49%" height="40" alt="Logística y analítica de la cadena de suministro">
+  <img src="assets/fields/data-es.svg" width="49%" height="40" alt="Analítica de datos, inteligencia de negocios y Big Data">
+  <img src="assets/fields/network-es.svg" width="49%" height="40" alt="Redes e infraestructura de TI">
+  <img src="assets/fields/security-es.svg" width="49%" height="40" alt="Ciberseguridad">
+  <img src="assets/fields/ai-es.svg" width="49%" height="40" alt="Inteligencia artificial y aprendizaje automático">
+  <img src="assets/fields/software-es.svg" width="49%" height="40" alt="Ingeniería de software y automatización de procesos">
+  <img src="assets/fields/cloud-es.svg" width="49%" height="40" alt="Nube y DevOps">
 </p>
 
 ### Herramientas técnicas
@@ -165,32 +168,35 @@ Uso estas herramientas y métodos en cursos y proyectos. Mi experiencia varía s
 **En aprendizaje y mejora continua** · También sigo reforzando la analítica de la cadena de suministro.<br>
 <img src="assets/toolbox/data-engineering.svg" height="28" alt="Databricks, PySpark"> <img src="assets/toolbox/erp.svg" height="28" alt="ERP, Fundamentos de SAP"> <img src="assets/toolbox/defense.svg" height="28" alt="Ciberseguridad defensiva"> <img src="assets/toolbox/network-security.svg" height="28" alt="Seguridad de redes">
 
-<p align="center"><img src="assets/divider.svg" width="644" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="100%" height="20" alt=""></p>
 
 ### ♡ Proyectos destacados
 
 <p align="center">
-  <a href="https://github.com/ann0912/DentaIA-Kids-ML"><img src="assets/projects/dentaia-es.svg" alt="DentaIA Kids ML. Visión por computadora. Modelos académicos para segmentar dientes y lesiones en imágenes dentales. PyTorch · Torchvision · RF-DETR. Ver repositorio."></a>
-  <a href="https://github.com/ann0912/pfc3-examen"><img src="assets/projects/lima-es.svg" alt="Lima Norte Saludable. Web y seguridad. Registro de mascotas y reportes sanitarios con seguimiento municipal y acceso por rol. Leaflet · Supabase · PostgreSQL. Ver repositorio."></a>
-  <a href="https://github.com/ann0912/forestwatch-ai"><img src="assets/projects/forestwatch-es.svg" alt="ForestWatch AI. Analítica ambiental. Gráficos y proyecciones exploratorias de la pérdida de cobertura arbórea en Perú. pandas · Plotly · Streamlit. Ver repositorio."></a>
-  <a href="https://github.com/ann0912/smartgrid-ai-rag"><img src="assets/projects/smartgrid-es.svg" alt="SmartGrid AI RAG. IA generativa. Chat que consulta textos para responder sobre redes eléctricas inteligentes. Gemini · MongoDB Atlas · Streamlit. Ver repositorio."></a>
+  <a href="https://github.com/ann0912/DentaIA-Kids-ML"><img src="assets/projects/dentaia-es.svg" width="49%" height="88" alt="DentaIA Kids ML. Visión por computadora. Modelos académicos para segmentar dientes y lesiones en imágenes dentales. PyTorch · Torchvision · RF-DETR. Ver repositorio."></a>
+  <a href="https://github.com/ann0912/pfc3-examen"><img src="assets/projects/lima-es.svg" width="49%" height="88" alt="Lima Norte Saludable. Web y seguridad. Registro de mascotas y reportes sanitarios con seguimiento municipal y acceso por rol. Leaflet · Supabase · PostgreSQL. Ver repositorio."></a>
+  <a href="https://github.com/ann0912/forestwatch-ai"><img src="assets/projects/forestwatch-es.svg" width="49%" height="88" alt="ForestWatch AI. Analítica ambiental. Gráficos y proyecciones exploratorias de la pérdida de cobertura arbórea en Perú. pandas · Plotly · Streamlit. Ver repositorio."></a>
+  <a href="https://github.com/ann0912/smartgrid-ai-rag"><img src="assets/projects/smartgrid-es.svg" width="49%" height="88" alt="SmartGrid AI RAG. IA generativa. Chat que consulta textos para responder sobre redes eléctricas inteligentes. Gemini · MongoDB Atlas · Streamlit. Ver repositorio."></a>
 </p>
 
-- **[DentaIA Kids ML](https://github.com/ann0912/DentaIA-Kids-ML)** · El componente académico de aprendizaje automático de DentaIA usa Mask R-CNN (ResNet-50-FPN) para dientes individuales, U-Net (ResNet-34) para lesiones y MobileNetV3-Small para la calidad de imagen. La detección carga por separado los pesos de RF-DETR Small. Los experimentos no establecen validez clínica.
-- **[Lima Norte Saludable](https://github.com/ann0912/pfc3-examen)** · La aplicación en JavaScript muestra ubicaciones aproximadas en el mapa público. Supabase Auth, la seguridad por filas de PostgreSQL y el almacenamiento privado controlan el acceso. GitHub Actions ejecuta pruebas de Node.js, CodeQL y Gitleaks antes del despliegue en Vercel.
-- **[ForestWatch AI](https://github.com/ann0912/forestwatch-ai)** · La aplicación compara las proyecciones de Ridge con una referencia que repite la pérdida del año anterior. La pérdida de cobertura arbórea puede ser temporal.
-- **[SmartGrid AI RAG](https://github.com/ann0912/smartgrid-ai-rag)** · Gemini convierte cada pregunta en un vector y redacta la respuesta con los fragmentos recuperados por búsqueda vectorial en MongoDB Atlas.
+<details>
+<summary>Detalles técnicos de los cuatro proyectos</summary>
+
+- **[DentaIA Kids ML](https://github.com/ann0912/DentaIA-Kids-ML)** · Este proyecto académico usa PyTorch y Torchvision. Aplica Mask R-CNN (ResNet-50-FPN) para dientes individuales, U-Net (ResNet-34) para lesiones y MobileNetV3-Small para la calidad de imagen. El módulo de detección carga por separado los pesos de RF-DETR Small. Los experimentos no establecen validez clínica.
+- **[Lima Norte Saludable](https://github.com/ann0912/pfc3-examen)** · La aplicación en JavaScript usa Leaflet para mostrar ubicaciones aproximadas en el mapa público y facilitar el seguimiento municipal. Supabase Auth, la seguridad por filas de PostgreSQL y el almacenamiento privado controlan el acceso según el rol. GitHub Actions ejecuta pruebas de Node.js, CodeQL y Gitleaks antes del despliegue en Vercel.
+- **[ForestWatch AI](https://github.com/ann0912/forestwatch-ai)** · La aplicación en Streamlit usa pandas y Plotly para visualizar la pérdida de cobertura arbórea en Perú. Compara las proyecciones exploratorias de Ridge con una referencia que repite la pérdida del año anterior. La pérdida de cobertura arbórea puede ser temporal.
+- **[SmartGrid AI RAG](https://github.com/ann0912/smartgrid-ai-rag)** · En el chat de Streamlit, Gemini convierte cada pregunta en un vector y redacta la respuesta con los fragmentos recuperados por búsqueda vectorial en MongoDB Atlas.
+
+</details>
 
 ### ✧ Próximos proyectos
 
-Ambos proyectos están en fase de planificación.
-
 <p align="center">
-  <img src="assets/projects/operations-es.svg" alt="Logistics Operations Analytics. Planificado. Analizar aduanas, flete internacional, transporte local, almacenaje e inventarios. Visualizar costos e indicadores operativos. Tecnologías previstas · Python · SQL · Excel · Power BI.">
-  <img src="assets/projects/labs-es.svg" alt="Network &amp; Cybersecurity Labs. Planificado. Crear y documentar prácticas de redes, virtualización, seguridad de redes y ciberseguridad defensiva. Tecnologías previstas · Cisco IOS · GNS3 · Linux.">
+  <img src="assets/projects/operations-es.svg" width="49%" height="88" alt="Logistics Operations Analytics. Planificado. Analizar aduanas, flete internacional, transporte local, almacenaje e inventarios. Visualizar costos e indicadores operativos. Tecnologías previstas · Python · SQL · Excel · Power BI.">
+  <img src="assets/projects/labs-es.svg" width="49%" height="88" alt="Network &amp; Cybersecurity Labs. Planificado. Crear y documentar prácticas de redes, virtualización, seguridad de redes y ciberseguridad defensiva. Tecnologías previstas · Cisco IOS · GNS3 · Linux.">
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="644" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="100%" height="20" alt=""></p>
 
 ### ✿ Formación y experiencia internacional
 
@@ -219,4 +225,4 @@ Planeo aplicar la **analítica de la cadena de suministro** a los costos y las o
 
 </details>
 
-<p align="center"><img src="assets/footer.svg" width="644" alt=""></p>
+<p align="center"><img src="assets/footer.svg" width="100%" height="20" alt=""></p>

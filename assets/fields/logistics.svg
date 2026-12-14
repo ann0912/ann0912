@@ -1,40 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="644" height="152" viewBox="0 0 644 152" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="40" role="img" aria-labelledby="title">
   <title id="title">Logistics &amp; Supply Chain Analytics</title>
-  <desc id="desc">International trade · Customs · International freight · Local transport · Warehousing · Inventory · Operations analytics</desc>
   <style>
-    .compact { display: none }
-    @media (max-width: 520px) {
-      .wide { display: none }
-      .compact { display: inline }
+    text { font: bold 15px 'Times New Roman', 'Liberation Serif', serif; fill: #201D20 }
+    .line { stroke: #795343; stroke-opacity: .22 }
+    .medium, .narrow, .mini { display: none }
+    @media (max-width: 389px) {
+      .full { display: none }
+      .medium { display: inline }
+      text { font-size: 14px }
+    }
+    @media (max-width: 329px) {
+      .medium { display: none }
+      .narrow { display: inline }
+    }
+    @media (max-width: 179px) {
+      .narrow { display: none }
+      .mini { display: inline }
+      text { font-size: 12px }
+    }
+    @media (max-width: 129px) {
+      .mini { transform: scaleX(.89) }
+    }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #FFFCF7 }
+      .line { stroke: #BBD9EE; stroke-opacity: .35 }
     }
   </style>
-  <rect width="644" height="147" rx="10" fill="#78283E"/>
-  <g class="wide">
-    <g transform="translate(14 49) scale(.62)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#201D20">
-      <path d="M4 13Q56-28 110 10T181-9" stroke="#FFFCF7" stroke-dasharray="3 6" fill="none"/>
-      <path d="M164-6L200-20L185 6L181-3L173 4L173-2Z" fill="#BBD9EE" stroke="#FFFCF7"/>
-      <path d="M173-1L192-15L181-3" stroke="#795343" fill="none" stroke-width="1"/>
-      <path d="M31 54V20H54V54M27 20H59V29H27Z" fill="#FFFCF7"/>
-      <path d="M37 14V5H48V14Z" fill="#EBC3D0"/>
-      <path d="M34 25h4m5 0h4m5 0h2M36 35h12" stroke="#78283E"/>
-      <path d="M62 51V28H94V51M94 28H126V51H94Z" fill="#BBD9EE"/>
-      <path d="M126 51V28H158V51M94 28V10H126V28Z" fill="#EBC3D0"/>
-      <path d="M70 33v12m8-12v12m8-12v12m16-12v12m8-12v12m8-12v12m16-12v12m8-12v12m8-12v12M102 14v9m8-9v9m8-9v9" stroke="#795343" stroke-width="1.4"/>
-      <path d="M14 50H142L156 41H186L163 78H31Z" fill="#FFFCF7"/>
-      <path d="M24 66H170L163 78H31Z" fill="#201D20"/>
-      <path d="M47 58h2m14 0h2m14 0h2m62-2h8" stroke="#78283E" stroke-width="5"/>
-      <path d="M4 78q12-10 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0M29 89q12-10 24 0t24 0t24 0t24 0t24 0t24 0" fill="none" stroke="#BBD9EE" stroke-width="3"/>
-    </g>
-    <path d="M153 30V117" stroke="#EBC3D0" stroke-opacity=".55"/>
-  <text x="172" y="54" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="24" fill="#FFFCF7" text-anchor="start" font-weight="bold">Logistics &amp; Supply Chain Analytics</text>
-  <text x="172" y="83" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="start">International trade · Customs · International freight</text>
-  <text x="172" y="106" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#FFFCF7" text-anchor="start" textLength="424.8" lengthAdjust="spacingAndGlyphs">Local transport · Warehousing · Inventory · Operations analytics</text>
-  </g>
-  <g class="compact">
-    <path d="M25 47H619" stroke="#EBC3D0" stroke-opacity=".45"/>
-  <text x="322" y="36" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="33" fill="#FFFCF7" text-anchor="middle" font-weight="bold">Logistics &amp; Supply Chain Analytics</text>
-  <text x="322" y="72" font-family="Arial, 'Liberation Sans', sans-serif" font-size="26" fill="#FFFCF7" text-anchor="middle">Trade · Customs · Freight</text>
-  <text x="322" y="103" font-family="Arial, 'Liberation Sans', sans-serif" font-size="26" fill="#FFFCF7" text-anchor="middle">Local transport · Warehousing</text>
-  <text x="322" y="134" font-family="Arial, 'Liberation Sans', sans-serif" font-size="26" fill="#FFFCF7" text-anchor="middle">Inventory · Operations analytics</text>
-  </g>
+  <line class="line" x1="0" y1="39" x2="100%" y2="39"/>
+    <svg x="3" y="9" width="21" height="21" viewBox="-10 -10 68 68">
+      <circle cx="24" cy="24" r="32" fill="#78283E" stroke="#FFFCF7" stroke-width="2" stroke-opacity=".45"/>
+      <path d="M5 25H43L37 36H11ZM12 25V14H23V25M23 25V14H35V25M6 40Q11 36 16 40T26 40T36 40T46 40" stroke="#FFFCF7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>
+    <text x="31" y="24" class="full">Logistics &amp; Supply Chain Analytics</text>
+    <text x="31" y="24" class="medium">Logistics &amp; Supply Chain Analytics</text>
+    <text x="31" y="16" class="narrow">Logistics &amp; Supply</text>
+    <text x="31" y="31" class="narrow">Chain Analytics</text>
+    <text x="29" y="16" class="mini">Logistics &amp;</text>
+    <text x="29" y="31" class="mini">Supply Chain</text>
 </svg>
