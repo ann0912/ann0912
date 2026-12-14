@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="156" viewBox="0 0 348 156" role="img" aria-labelledby="title desc">
+  <title id="title">Nube y DevOps</title>
+  <desc id="desc">Infraestructura en la nube · Despliegue. Automatización · CI/CD.</desc>
+  <rect width="348" height="152" rx="17" fill="#BBD9EE"/>
+  <rect width="348" height="152" rx="17" fill="#795343" opacity=".11"/><path d="M0 18Q0 0 18 0H98Q54 56 0 74" fill="#795343" opacity=".25"/>
+  <rect x="6" y="6" width="336" height="140" rx="12" fill="none" stroke="#795343" stroke-opacity=".72"/>
+  <path d="M24 82H324" stroke="#201D20" stroke-dasharray="2 4" opacity=".58"/>
+  <g transform="translate(48 44) rotate(-9) scale(0.92)" stroke="#78283E" fill="none">
+    <circle r="31" fill="#FFFCF7" stroke-width="1.4"/>
+    <circle r="27" stroke-dasharray="1 3" stroke-linecap="round"/>
+    <path transform="translate(-19 -19) scale(.79)" d="M12 32A9 9 0 0 1 12 14A13 13 0 0 1 37 18A7 7 0 0 1 37 32M24 40V20M17 27l7-7 7 7M11 40h5m16 0h5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/>
+  </g>
+  <path transform="translate(312 24) scale(0.48)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#201D20"/>
+  <path transform="translate(324 34) scale(0.28)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#201D20"/>
+  <text x="91" y="51" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="22" fill="#201D20" text-anchor="start" font-weight="bold">Nube y DevOps</text>
+  <text x="174" y="107" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#201D20" text-anchor="middle">Infraestructura en la nube · Despliegue</text>
+  <text x="174" y="130" font-family="Arial, 'Liberation Sans', sans-serif" font-size="15" fill="#201D20" text-anchor="middle">Automatización · CI/CD</text>
+</svg>

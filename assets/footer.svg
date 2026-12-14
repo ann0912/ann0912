@@ -1,22 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 132" role="img" aria-labelledby="title">
-  <title id="title">Soft aesthetics. Strong foundations. ♡</title>
-  <rect width="900" height="132" rx="18" fill="#201D20"/>
-  <rect x="10" y="10" width="880" height="112" rx="11" fill="none" stroke="#BBD9EE"/>
-  <rect x="16" y="16" width="868" height="100" rx="8" fill="none" stroke="#EBC3D0" stroke-dasharray="1 6" stroke-linecap="round"/>
-  <g id="sky">
-    <defs><path id="spark" d="M0-15Q1-1 11 0Q1 1 0 15Q-1 1-11 0Q-1-1 0-15" fill="#EBC3D0"/></defs>
-    <use xlink:href="#spark" x="135" y="50"/>
-    <use xlink:href="#spark" transform="translate(37 80) scale(.58)"/>
-    <use xlink:href="#spark" transform="translate(165 96) scale(.38)"/>
-    <path d="M48 41h3m61 51h3m53-58h3m57 6h3m89 57h3m52-64h3" stroke="#BBD9EE" stroke-width="3" stroke-linecap="round"/>
-  </g>
-  <use xlink:href="#sky" transform="translate(900 132) rotate(180)"/>
-  <path d="M93 39A28 28 0 1 0 116 75A24 24 0 0 1 93 39Z" fill="#BBD9EE"/>
-  <g transform="translate(815 66) rotate(12)" stroke="#795343" stroke-width="1.5" stroke-linejoin="round">
-    <rect x="-32" y="-22" width="64" height="44" rx="3" fill="#FFFCF7"/>
-    <path d="M-31 21L0-4L31 21M-31-21L0 5L31-21" fill="#FFFCF7"/>
-    <path d="M0 11C-22-2-7-13 0-5C7-13 22-2 0 11Z" fill="#78283E" stroke="none"/>
-  </g>
-  <text x="425" y="77" text-anchor="middle" font-family="'Times New Roman', 'Liberation Serif', serif" font-style="italic" font-size="36" textLength="493" lengthAdjust="spacingAndGlyphs" fill="#FFFCF7">Soft aesthetics. Strong foundations.</text>
-  <path d="M704 81C663 54 694 42 704 58C714 42 745 54 704 81Z" fill="none" stroke="#EBC3D0" stroke-width="2.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 146" aria-hidden="true">
+  <defs>
+    <path id="star" d="M0-16Q1-2 10 0Q1 1 0 16Q-1 1-10 0Q-1-2 0-16Z"/>
+    <g id="petal">
+      <path d="M0 1C-5-2-14-12-9-19Q-5-24 0-19Q5-24 9-19C14-12 5-2 0 1Z" fill="#EBC3D0" stroke="#795343" stroke-width=".9"/>
+      <path d="M0-2Q-4-6-4-13L0-10L4-13Q4-6 0-2" fill="#FFFCF7" opacity=".8"/>
+    </g>
+    <g id="bloom">
+      <use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(72)"/>
+      <use xlink:href="#petal" transform="rotate(144)"/><use xlink:href="#petal" transform="rotate(216)"/>
+      <use xlink:href="#petal" transform="rotate(288)"/>
+      <circle r="4" fill="#78283E" stroke="#FFFCF7" stroke-width="2"/>
+    </g>
+    <g id="leaf" stroke="#795343" stroke-width="1.2">
+      <path d="M0 0Q-3-25 32-29Q29-3 0 0Z" fill="#BBD9EE"/>
+      <path d="M0 0L24-22M10-9L20-10M15-14L16-21" fill="none"/>
+    </g>
+    <g id="loop" stroke-linejoin="round">
+      <path d="M0 2C-21 21-7 58-52 84L-30 83L-29 99C4 69-13 40 7 6Z" fill="#78283E" stroke="#201D20"/>
+      <path d="M-42 81C-8 59-24 30 1 9M-27 90C-5 66-17 41 4 12" stroke="#EBC3D0" opacity=".75" fill="none"/>
+      <path d="M0-1Q-72-57-76-22L-80 9C-80 34-32 13 0 5Z" fill="#78283E" stroke="#201D20" stroke-width="1.5"/>
+      <path d="M-75 16C-73-8-47 6-5 3C-36 11-68 27-75 16" fill="#201D20" opacity=".55"/>
+      <path d="M-75 17C-74-8-45 8-8 3M-5 0C-47-20-70-45-73-14L-76 7M-13-1L-39-8" fill="none" stroke="#EBC3D0" stroke-width="1.3"/>
+      <path d="M-61-23Q-52-23-38-15L-45-15Z" fill="#FFFCF7"/>
+    </g>
+    <g id="garland">
+      <path d="M16 43 Q110 142 203 48 Q305 141 402 50" stroke="#EBC3D0" fill="none" stroke-width="2"/>
+      <path d="M16 52 Q110 151 203 57 Q305 150 402 59" stroke="#BBD9EE" stroke-width="3" fill="none" stroke-dasharray=".1 8" stroke-linecap="round"/>
+      <g fill="#BBD9EE">
+        <use xlink:href="#star" transform="translate(70 46) scale(.7)"/>
+        <use xlink:href="#star" transform="translate(152 51) scale(.5)"/>
+        <use xlink:href="#star" transform="translate(281 53) scale(.6)"/>
+        <use xlink:href="#star" transform="translate(363 38) scale(.5)"/>
+        <circle cx="48" cy="95" r="2"/><circle cx="130" cy="32" r="2"/>
+        <circle cx="255" cy="102" r="2"/><circle cx="384" cy="88" r="2"/>
+      </g>
+      <path d="M110 95v19M306 96v16" stroke="#FFFCF7"/>
+      <use xlink:href="#star" x="110" y="113" fill="#FFFCF7"/>
+      <use xlink:href="#star" x="306" y="113" fill="#EBC3D0"/>
+      <use xlink:href="#bloom" transform="translate(111 61) scale(.77)"/>
+      <use xlink:href="#bloom" transform="translate(323 63) scale(.64)"/>
+      <g transform="translate(203 49) rotate(-6) scale(.59)">
+    <use xlink:href="#loop"/><use xlink:href="#loop" transform="scale(-1 1) rotate(-6)"/>
+    <rect x="-12" y="-14" width="24" height="28" rx="8" fill="#78283E" stroke="#201D20" stroke-width="1.4"/>
+    <path d="M-7 9Q-11-3-6-11M6-10Q9-3 7 5" fill="none" stroke="#EBC3D0" stroke-width="1.6"/>
+      </g>
+      <use xlink:href="#leaf" transform="translate(412 92) rotate(-110) scale(.76)"/>
+      <use xlink:href="#leaf" transform="translate(412 94) rotate(-146) scale(.72)"/>
+      <use xlink:href="#bloom" transform="translate(416 96) scale(.72)"/>
+    </g>
+  </defs>
+  <rect width="900" height="146" rx="18" fill="#201D20"/>
+  <rect x="9" y="9" width="882" height="128" rx="12" stroke="#BBD9EE" fill="none"/>
+  <rect x="15" y="15" width="870" height="116" rx="10" stroke="#EBC3D0" fill="none" stroke-linecap="round" stroke-dasharray="1 6"/>
+  <path d="M459 28A40 40 0 1 0 488 78A34 34 0 0 1 459 28Z" fill="#FFFCF7"/>
+  <use xlink:href="#garland"/>
+  <use xlink:href="#garland" transform="translate(900) scale(-1 1)"/>
+  <use xlink:href="#star" x="469" y="50" fill="#EBC3D0"/>
+  <use xlink:href="#bloom" transform="translate(450 110) scale(.55)"/>
 </svg>

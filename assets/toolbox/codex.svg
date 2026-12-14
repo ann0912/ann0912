@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="30" viewBox="0 0 82 30" role="img" font-family="Arial, 'Liberation Sans', sans-serif" font-size="13" font-weight="bold">
+  <title>Codex</title>
+  <g transform="translate(0 1)">
+    <rect x=".5" y=".5" width="81" height="27" rx="8" fill="#EBC3D0" stroke="#EBC3D0"/>
+    <path transform="translate(9 6)" d="M8 1Q9 7 15 8Q9 9 8 15Q7 9 1 8Q7 7 8 1Z" fill="none" stroke="#201D20" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="31" y="18.5" fill="#201D20">Codex</text>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="252" viewBox="0 0 700 252" role="img" aria-labelledby="title desc">
+  <title id="title">Logística y analítica de la cadena de suministro</title>
+  <desc id="desc">Comercio internacional · Procesos aduaneros · Flete internacional · Transporte local · Almacenaje e inventarios · Analítica de operaciones</desc>
+  <style>
+    .narrow { display: none }
+    @media (max-width: 520px) {
+      .full { display: none }
+      .narrow { display: inline }
+    }
+  </style>
+  <rect width="700" height="247" rx="21" fill="#78283E"/>
+  <rect x="7" y="7" width="686" height="233" rx="16" stroke="#EBC3D0" fill="none"/>
+  <path d="M36 13H664Q664 36 687 36V211Q664 211 664 234H36Q36 211 13 211V36Q36 36 36 13Z" fill="none" stroke="#EBC3D0" stroke-dasharray="2 4"/>
+  <g class="full">
+  <text x="350" y="61" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="29" fill="#FFFCF7" text-anchor="middle" font-weight="bold" textLength="583.5" lengthAdjust="spacingAndGlyphs">Logística y analítica de la cadena de suministro</text>
+    <path d="M70 79H332M368 79H630" stroke="#EBC3D0"/>
+    <g transform="translate(42 113)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke="#201D20">
+      <circle cx="94" cy="38" r="62" fill="#EBC3D0" opacity=".22" stroke="none"/>
+      <path d="M4 13Q56-28 110 10T181-9" stroke="#FFFCF7" stroke-dasharray="3 6" fill="none"/>
+      <path d="M164-6L200-20L185 6L181-3L173 4L173-2Z" fill="#BBD9EE" stroke="#FFFCF7"/>
+      <path d="M173-1L192-15L181-3" stroke="#795343" fill="none" stroke-width="1"/>
+      <path d="M31 54V20H54V54M27 20H59V29H27Z" fill="#FFFCF7"/>
+      <path d="M37 14V5H48V14Z" fill="#EBC3D0"/>
+      <path d="M34 25h4m5 0h4m5 0h2M36 35h12" stroke="#78283E"/>
+      <path d="M62 51V28H94V51M94 28H126V51H94Z" fill="#BBD9EE"/>
+      <path d="M126 51V28H158V51M94 28V10H126V28Z" fill="#EBC3D0"/>
+      <path d="M70 33v12m8-12v12m8-12v12m16-12v12m8-12v12m8-12v12m16-12v12m8-12v12m8-12v12M102 14v9m8-9v9m8-9v9" stroke="#795343" stroke-width="1.4"/>
+      <path d="M14 50H142L156 41H186L163 78H31Z" fill="#FFFCF7"/>
+      <path d="M24 66H170L163 78H31Z" fill="#201D20"/>
+      <path d="M47 58h2m14 0h2m14 0h2m62-2h8" stroke="#78283E" stroke-width="5"/>
+      <path d="M4 78q12-10 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0M29 89q12-10 24 0t24 0t24 0t24 0t24 0t24 0" fill="none" stroke="#BBD9EE" stroke-width="3"/>
+    </g>
+  <path transform="translate(350 79) scale(0.67)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#EBC3D0"/>
+  <path transform="translate(63 151) scale(0.65)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#EBC3D0"/>
+  <path transform="translate(244 150) scale(0.45)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#BBD9EE"/>
+  <g transform="translate(657 211) rotate(12) scale(0.66)" stroke="#201D20" stroke-width="1.4">
+    <path d="M0-7C-12-24 12-24 7-8C23-14 25 7 8 4C21 18 1 25 0 9C-5 26-23 12-9 4C-27 4-17-17-5-8Q-2-6 0-7Z" fill="#EBC3D0"/>
+    <circle r="3.6" fill="#201D20"/>
+  </g>
+  <path transform="translate(260 114) scale(0.34)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#BBD9EE"/>
+  <text x="272" y="119" font-family="Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#FFFCF7" text-anchor="start">Comercio internacional</text>
+  <path transform="translate(260 151) scale(0.34)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#BBD9EE"/>
+  <text x="272" y="156" font-family="Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#FFFCF7" text-anchor="start">Procesos aduaneros</text>
+  <path transform="translate(260 188) scale(0.34)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#BBD9EE"/>
+  <text x="272" y="193" font-family="Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#FFFCF7" text-anchor="start">Flete internacional</text>
+  <path transform="translate(454 114) scale(0.34)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#BBD9EE"/>
+  <text x="466" y="119" font-family="Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#FFFCF7" text-anchor="start">Transporte local</text>
+  <path transform="translate(454 151) scale(0.34)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#BBD9EE"/>
+  <text x="466" y="156" font-family="Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#FFFCF7" text-anchor="start" textLength="178.9" lengthAdjust="spacingAndGlyphs">Almacenaje e inventarios</text>
+  <path transform="translate(454 188) scale(0.34)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#BBD9EE"/>
+  <text x="466" y="193" font-family="Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#FFFCF7" text-anchor="start">Analítica de operaciones</text>
+  </g>
+  <g class="narrow">
+  <text x="350" y="53" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="39" fill="#FFFCF7" text-anchor="middle" font-weight="bold">Logística y analítica de</text>
+  <text x="350" y="99" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="39" fill="#FFFCF7" text-anchor="middle" font-weight="bold">la cadena de suministro</text>
+  <path transform="translate(66 65) scale(1.2)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#EBC3D0"/>
+  <path transform="translate(634 65) scale(1.2)" d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14Z" fill="#EBC3D0"/>
+  <text x="350" y="136" font-family="Arial, 'Liberation Sans', sans-serif" font-size="27" fill="#FFFCF7" text-anchor="middle" textLength="547.7" lengthAdjust="spacingAndGlyphs">Comercio internacional · Procesos aduaneros</text>
+  <text x="350" y="173" font-family="Arial, 'Liberation Sans', sans-serif" font-size="27" fill="#FFFCF7" text-anchor="middle">Flete internacional · Transporte local</text>
+  <text x="350" y="210" font-family="Arial, 'Liberation Sans', sans-serif" font-size="26" fill="#FFFCF7" text-anchor="middle" textLength="596.7" lengthAdjust="spacingAndGlyphs">Almacenaje e inventarios · Analítica de operaciones</text>
+  </g>
+</svg>

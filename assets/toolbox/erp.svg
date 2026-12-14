@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="213" height="30" viewBox="0 0 213 30" role="img" font-family="Arial, 'Liberation Sans', sans-serif" font-size="13" font-weight="bold">
-  <title>ERP and SAP fundamentals</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="231" height="30" viewBox="0 0 231 30" role="img" font-family="Arial, 'Liberation Sans', sans-serif" font-size="13" font-weight="bold">
+  <title>ERP, SAP fundamentals</title>
   <g transform="translate(0 1)">
-    <rect x=".5" y=".5" width="212" height="27" rx="8" fill="#78283E" stroke="#EBC3D0"/>
+    <rect x=".5" y=".5" width="68" height="27" rx="8" fill="#78283E" stroke="#EBC3D0"/>
     <path transform="translate(9 6)" d="M2 14V9h2v5M7 14V6h2v8M12 14V2h2v12" fill="none" stroke="#FFFCF7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="31" y="18.5" fill="#FFFCF7">ERP and SAP fundamentals</text>
+    <text x="31" y="18.5" fill="#FFFCF7">ERP</text>
+  </g>
+  <g transform="translate(74 1)">
+    <rect x=".5" y=".5" width="156" height="27" rx="8" fill="#78283E" stroke="#EBC3D0"/>
+    <path transform="translate(9 6)" d="M2 14V9h2v5M7 14V6h2v8M12 14V2h2v12" fill="none" stroke="#FFFCF7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="31" y="18.5" fill="#FFFCF7">SAP fundamentals</text>
   </g>
 </svg>

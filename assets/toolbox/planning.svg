@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="30" viewBox="0 0 152 30" role="img" font-family="Arial, 'Liberation Sans', sans-serif" font-size="13" font-weight="bold">
+  <title>Jira, Scrum</title>
+  <g transform="translate(0 1)">
+    <rect x=".5" y=".5" width="64" height="27" rx="8" fill="#BBD9EE" stroke="#BBD9EE"/>
+    <path transform="translate(9 6)" d="M1 12l4-5 4 2 6-7m-5 0h5v5" fill="none" stroke="#201D20" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="31" y="18.5" fill="#201D20">Jira</text>
+  </g>
+  <g transform="translate(70 1)">
+    <rect x=".5" y=".5" width="81" height="27" rx="8" fill="#BBD9EE" stroke="#BBD9EE"/>
+    <path transform="translate(9 6)" d="M1 12l4-5 4 2 6-7m-5 0h5v5" fill="none" stroke="#201D20" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="31" y="18.5" fill="#201D20">Scrum</text>
+  </g>
+</svg>
