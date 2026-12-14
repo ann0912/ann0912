@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 132" role="img" aria-labelledby="title">
+  <title id="title">Soft aesthetics. Strong foundations. ♡</title>
+  <rect width="900" height="132" rx="18" fill="#201D20"/>
+  <rect x="10" y="10" width="880" height="112" rx="11" fill="none" stroke="#BBD9EE"/>
+  <rect x="16" y="16" width="868" height="100" rx="8" fill="none" stroke="#EBC3D0" stroke-dasharray="1 6" stroke-linecap="round"/>
+  <g id="sky">
+    <defs><path id="spark" d="M0-15Q1-1 11 0Q1 1 0 15Q-1 1-11 0Q-1-1 0-15" fill="#EBC3D0"/></defs>
+    <use xlink:href="#spark" x="135" y="50"/>
+    <use xlink:href="#spark" transform="translate(37 80) scale(.58)"/>
+    <use xlink:href="#spark" transform="translate(165 96) scale(.38)"/>
+    <path d="M48 41h3m61 51h3m53-58h3m57 6h3m89 57h3m52-64h3" stroke="#BBD9EE" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <use xlink:href="#sky" transform="translate(900 132) rotate(180)"/>
+  <path d="M93 39A28 28 0 1 0 116 75A24 24 0 0 1 93 39Z" fill="#BBD9EE"/>
+  <g transform="translate(815 66) rotate(12)" stroke="#795343" stroke-width="1.5" stroke-linejoin="round">
+    <rect x="-32" y="-22" width="64" height="44" rx="3" fill="#FFFCF7"/>
+    <path d="M-31 21L0-4L31 21M-31-21L0 5L31-21" fill="#FFFCF7"/>
+    <path d="M0 11C-22-2-7-13 0-5C7-13 22-2 0 11Z" fill="#78283E" stroke="none"/>
+  </g>
+  <text x="425" y="77" text-anchor="middle" font-family="'Times New Roman', 'Liberation Serif', serif" font-style="italic" font-size="36" textLength="493" lengthAdjust="spacingAndGlyphs" fill="#FFFCF7">Soft aesthetics. Strong foundations.</text>
+  <path d="M704 81C663 54 694 42 704 58C714 42 745 54 704 81Z" fill="none" stroke="#EBC3D0" stroke-width="2.6"/>
+</svg>

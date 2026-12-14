@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="30" viewBox="0 0 198 30" role="img" font-family="Arial, 'Liberation Sans', sans-serif" font-size="13" font-weight="bold">
+  <title>Docker, VirtualBox</title>
+  <g transform="translate(0 1)">
+    <rect x=".5" y=".5" width="85" height="27" rx="8" fill="#795343" stroke="#BBD9EE"/>
+    <path transform="translate(9 6)" d="M2 11h4v4H2zM10 11h4v4h-4zM6 1h4v4H6zM8 5v3M4 11V8h8v3" fill="none" stroke="#FFFCF7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="31" y="18.5" fill="#FFFCF7">Docker</text>
+  </g>
+  <g transform="translate(91 1)">
+    <rect x=".5" y=".5" width="106" height="27" rx="8" fill="#795343" stroke="#BBD9EE"/>
+    <path transform="translate(9 6)" d="M2 11h4v4H2zM10 11h4v4h-4zM6 1h4v4H6zM8 5v3M4 11V8h8v3" fill="none" stroke="#FFFCF7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="31" y="18.5" fill="#FFFCF7">VirtualBox</text>
+  </g>
+</svg>

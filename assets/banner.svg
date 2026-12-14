@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 354" role="img" aria-labelledby="title desc">
+  <title id="title">Anelis Mitma · Information Systems Engineering</title>
+  <desc id="desc">A little corner of my world. Logistics · Data Analytics · Networks · Cybersecurity · AI. A cherry ribbon and pink blossoms frame an ivory letter.</desc>
+  <style>
+    .compact { display: none }
+    @media (max-width: 540px) {
+      .wide { display: none }
+      .compact { display: inline }
+    }
+  </style>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.6" fill="#FFFCF7"/>
+    </pattern>
+    <path id="star" d="M0-16Q1-2 10 0Q1 1 0 16Q-1 1-10 0Q-1-2 0-16Z"/>
+    <g id="petal">
+      <path d="M0 1C-5-2-14-12-9-19Q-5-24 0-19Q5-24 9-19C14-12 5-2 0 1Z" fill="#EBC3D0" stroke="#795343" stroke-width=".9"/>
+      <path d="M0-2Q-4-6-4-13L0-10L4-13Q4-6 0-2" fill="#FFFCF7" opacity=".8"/>
+    </g>
+    <g id="bloom">
+      <use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(72)"/>
+      <use xlink:href="#petal" transform="rotate(144)"/><use xlink:href="#petal" transform="rotate(216)"/>
+      <use xlink:href="#petal" transform="rotate(288)"/>
+      <circle r="4" fill="#78283E" stroke="#FFFCF7" stroke-width="2"/>
+    </g>
+    <g id="leaf" stroke="#795343" stroke-width="1.2">
+      <path d="M0 0Q-3-25 32-29Q29-3 0 0Z" fill="#BBD9EE"/>
+      <path d="M0 0L24-22M10-9L20-10M15-14L16-21" fill="none"/>
+    </g>
+    <g id="sprig">
+      <path d="M-23 59Q20 28 6-61M-11 39Q-7-6-47-25M4 5Q32-3 41-39" fill="none" stroke="#795343" stroke-width="2"/>
+      <use xlink:href="#leaf" transform="translate(-17 40) rotate(-93)"/>
+      <use xlink:href="#leaf" transform="translate(6 -17) rotate(-72) scale(.88)"/>
+      <use xlink:href="#leaf" transform="translate(22 -6) rotate(56) scale(.8)"/>
+      <use xlink:href="#leaf" transform="translate(-21 46) rotate(40)"/>
+      <use xlink:href="#bloom" transform="translate(5 -52) rotate(-16) scale(.7)"/>
+      <use xlink:href="#bloom" transform="translate(40 -35) scale(.52)"/>
+      <use xlink:href="#bloom" transform="translate(-40 -18) rotate(25) scale(.78)"/>
+      <use xlink:href="#bloom" transform="translate(-3 11) rotate(8) scale(1.16)"/>
+    </g>
+    <g id="loop" stroke-linejoin="round">
+      <path d="M0 2C-21 21-7 58-52 84L-30 83L-29 99C4 69-13 40 7 6Z" fill="#78283E" stroke="#201D20"/>
+      <path d="M-42 81C-8 59-24 30 1 9M-27 90C-5 66-17 41 4 12" stroke="#EBC3D0" opacity=".75" fill="none"/>
+      <path d="M0-1Q-72-57-76-22L-80 9C-80 34-32 13 0 5Z" fill="#78283E" stroke="#201D20" stroke-width="1.5"/>
+      <path d="M-75 16C-73-8-47 6-5 3C-36 11-68 27-75 16" fill="#201D20" opacity=".55"/>
+      <path d="M-75 17C-74-8-45 8-8 3M-5 0C-47-20-70-45-73-14L-76 7M-13-1L-39-8" fill="none" stroke="#EBC3D0" stroke-width="1.3"/>
+      <path d="M-61-23Q-52-23-38-15L-45-15Z" fill="#FFFCF7"/>
+    </g>
+  </defs>
+  <rect width="900" height="354" rx="21" fill="#BBD9EE"/>
+  <rect width="900" height="354" rx="21" fill="url(#dots)"/>
+  <rect x="28" y="23" width="844" height="308" rx="26" fill="#FFFCF7" stroke="#FFFCF7" stroke-width="14" stroke-linecap="round" stroke-dasharray=".1 12"/>
+  <g stroke="#795343" fill="none">
+    <rect x="35" y="30" width="830" height="294" rx="22" stroke-width="1.4"/>
+    <path d="M66 36H834Q834 61 859 61V293Q834 293 834 318H66Q66 293 41 293V61Q66 61 66 36Z"/>
+    <path d="M169 243H376M524 243H731" opacity=".6"/>
+  </g>
+  <use xlink:href="#sprig" transform="translate(82 269) rotate(28)"/>
+  <use xlink:href="#sprig" transform="translate(817 91) rotate(201)"/>
+  <g transform="translate(109 64) rotate(-14)">
+    <use xlink:href="#loop"/><use xlink:href="#loop" transform="scale(-1 1) rotate(-6)"/>
+    <rect x="-12" y="-14" width="24" height="28" rx="8" fill="#78283E" stroke="#201D20" stroke-width="1.4"/>
+    <path d="M-7 9Q-11-3-6-11M6-10Q9-3 7 5" fill="none" stroke="#EBC3D0" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(819 239) rotate(14)">
+    <path d="M-28 37Q-19 5 1-26Q7 8 23 29" fill="none" stroke="#795343" stroke-width="3"/>
+    <use xlink:href="#leaf" transform="translate(0 -24) rotate(40)"/>
+    <use xlink:href="#leaf" transform="translate(0 -24) scale(-.9 .9) rotate(23)"/>
+    <g id="cherry">
+      <path d="M-28 34C-67 17-56 81-25 76C1 71 1 21-28 34Z" fill="#78283E" stroke="#201D20" stroke-width="1.5"/>
+      <path d="M-44 51Q-43 40-36 40" stroke="#FFFCF7" stroke-linecap="round" fill="none" stroke-width="4"/>
+      <path d="M-32 71Q-18 73-12 53" fill="none" stroke="#EBC3D0"/>
+    </g>
+    <use xlink:href="#cherry" transform="translate(52 -6)"/>
+  </g>
+  <g fill="#78283E">
+    <use xlink:href="#star" transform="translate(192 125)"/>
+    <use xlink:href="#star" transform="translate(710 157) scale(.9)"/>
+    <use xlink:href="#star" transform="translate(271 74) scale(.65)"/>
+    <use xlink:href="#star" transform="translate(629 74) scale(.65)"/>
+    <use xlink:href="#star" transform="translate(450 243) scale(.55)"/>
+    <circle cx="420" cy="243" r="2.5"/><circle cx="480" cy="243" r="2.5"/>
+  </g>
+  <g fill="#BBD9EE">
+    <use xlink:href="#star" transform="translate(183 153) scale(.7)"/>
+    <use xlink:href="#star" transform="translate(729 136) scale(.7)"/>
+    <use xlink:href="#star" transform="translate(766 205)"/>
+    <use xlink:href="#star" transform="translate(132 192)"/>
+  </g>
+  <g text-anchor="middle" font-family="'Times New Roman', 'Liberation Serif', Times, serif">
+    <text x="450" y="82" font-size="28" font-style="italic" fill="#795343">a little corner of my world</text>
+    <text x="450" y="171" font-style="italic" font-size="94" textLength="475" lengthAdjust="spacingAndGlyphs" letter-spacing="-3" fill="#78283E">Anelis Mitma</text>
+    <text x="450" y="218" font-size="34" textLength="460" lengthAdjust="spacingAndGlyphs" fill="#201D20">Information Systems Engineering</text>
+    <text x="450" y="287" class="wide" font-size="24" textLength="562" lengthAdjust="spacingAndGlyphs" fill="#78283E">Logistics · Data Analytics · Networks · Cybersecurity · AI</text>
+    <text class="compact" font-size="30" fill="#78283E">
+      <tspan x="450" y="272">Logistics · Data Analytics · Networks</tspan>
+      <tspan x="450" y="305">Cybersecurity · AI</tspan>
+    </text>
+  </g>
+</svg>
