@@ -70,6 +70,7 @@ I use these tools and methods across coursework and projects. My experience vari
 <summary>Technical notes on the four projects</summary>
 
 - **[DentaIA Kids ML](https://github.com/ann0912/DentaIA-Kids-ML)** · This academic project uses PyTorch and Torchvision. It applies Mask R-CNN (ResNet-50-FPN) for individual teeth, U-Net (ResNet-34) for lesions and MobileNetV3-Small for image quality. Detection uses separate RF-DETR Small weights. These experiments do not establish clinical validity.
+  <br>**Academic Recognition:** Selected for the Scale Up stage of the Capstone Project Showcase 2026, USIL — December 1, 2026.
 - **[Lima Norte Saludable](https://github.com/ann0912/pfc3-examen)** · The JavaScript app uses Leaflet to map approximate report locations for municipal follow-up. Supabase Auth, PostgreSQL row-level security and private storage restrict access by role. GitHub Actions runs Node.js tests, CodeQL and Gitleaks before deployment to Vercel.
 - **[ForestWatch AI](https://github.com/ann0912/forestwatch-ai)** · The Streamlit app uses pandas and Plotly to chart tree cover loss in Peru. It compares exploratory Ridge projections with a baseline that repeats the previous year’s loss. Tree cover loss can be temporary.
 - **[SmartGrid AI RAG](https://github.com/ann0912/smartgrid-ai-rag)** · In the Streamlit chatbot, Gemini embeds each question and drafts an answer using passages retrieved by MongoDB Atlas vector search.
@@ -183,6 +184,7 @@ Uso estas herramientas y métodos en cursos y proyectos. Mi experiencia varía s
 <summary>Detalles técnicos de los cuatro proyectos</summary>
 
 - **[DentaIA Kids ML](https://github.com/ann0912/DentaIA-Kids-ML)** · Este proyecto académico usa PyTorch y Torchvision. Aplica Mask R-CNN (ResNet-50-FPN) para dientes individuales, U-Net (ResNet-34) para lesiones y MobileNetV3-Small para la calidad de imagen. El módulo de detección carga por separado los pesos de RF-DETR Small. Los experimentos no establecen validez clínica.
+  <br>**Reconocimiento académico:** El proyecto fue seleccionado para la etapa Scale Up del Capstone Project Showcase 2026 de la USIL — 1 de diciembre de 2026.
 - **[Lima Norte Saludable](https://github.com/ann0912/pfc3-examen)** · La aplicación en JavaScript usa Leaflet para mostrar ubicaciones aproximadas en el mapa público y facilitar el seguimiento municipal. Supabase Auth, la seguridad por filas de PostgreSQL y el almacenamiento privado controlan el acceso según el rol. GitHub Actions ejecuta pruebas de Node.js, CodeQL y Gitleaks antes del despliegue en Vercel.
 - **[ForestWatch AI](https://github.com/ann0912/forestwatch-ai)** · La aplicación en Streamlit usa pandas y Plotly para visualizar la pérdida de cobertura arbórea en Perú. Compara las proyecciones exploratorias de Ridge con una referencia que repite la pérdida del año anterior. La pérdida de cobertura arbórea puede ser temporal.
 - **[SmartGrid AI RAG](https://github.com/ann0912/smartgrid-ai-rag)** · En el chat de Streamlit, Gemini convierte cada pregunta en un vector y redacta la respuesta con los fragmentos recuperados por búsqueda vectorial en MongoDB Atlas.
